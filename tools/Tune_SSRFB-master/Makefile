@@ -1,6 +1,6 @@
 UNAME = $(shell uname)
 ifeq ($(UNAME),Linux)
-    PLASMA_ROOT = /home/kubota/Library/plasma-17.1
+    PLASMA_ROOT = $(HOME)/Library/plasma-17.1
     PLASMA_INC_DIR = $(PLASMA_ROOT)/include
     PLASMA_LIBS = $(PLASMA_ROOT)/lib/libcoreblas.a $(PLASMA_ROOT)/lib/libplasma.a
 
